@@ -1,0 +1,11 @@
+supplier_id,name,location,reliability_tier,capacity
+SUP001,Kisan Agro,Punjab,High,5000
+SUP002,Deccan Spices,Kerala,High,3000
+SUP003,Gujarat Oils,Gujarat,High,8000
+SUP004,Maharastra Traders,Maharashtra,Medium,4000
+SUP005,MP Grains,Madhya Pradesh,Medium,6000
+SUP006,UP Sugar Mills,Uttar Pradesh,Medium,10000
+SUP007,Southern Dairies,Tamil Nadu,Medium,2000
+SUP008,Eastern Pulses,West Bengal,Low,2500
+SUP009,Rajasthan Salts,Rajasthan,Low,7000
+SUP010,Local Mandi,Delhi,Low,1500

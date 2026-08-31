@@ -1,0 +1,21 @@
+sku_id,name,category,shelf_life_days,unit
+SKU001,Milk Powder,Dairy,180,kg
+SKU002,Turmeric,Spices,365,kg
+SKU003,Cumin,Spices,365,kg
+SKU004,Wheat Flour,Grains,90,kg
+SKU005,Basmati Rice,Grains,365,kg
+SKU006,Refined Sugar,Essentials,365,kg
+SKU007,Palm Oil,Oils,180,liter
+SKU008,Mustard Oil,Oils,180,liter
+SKU009,Iodized Salt,Essentials,365,kg
+SKU010,Black Pepper,Spices,365,kg
+SKU011,Red Chilli Powder,Spices,365,kg
+SKU012,Coriander Seeds,Spices,365,kg
+SKU013,Cardamom,Spices,365,kg
+SKU014,Cloves,Spices,365,kg
+SKU015,Cinnamon,Spices,365,kg
+SKU016,Toor Dal,Pulses,240,kg
+SKU017,Moong Dal,Pulses,240,kg
+SKU018,Chana Dal,Pulses,240,kg
+SKU019,Cashews,Nuts,180,kg
+SKU020,Almonds,Nuts,180,kg

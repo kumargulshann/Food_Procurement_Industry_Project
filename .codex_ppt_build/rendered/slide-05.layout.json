@@ -1,0 +1,816 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/d9b3tf",
+    "id": "d9b3tf",
+    "slide": 5,
+    "layoutId": "654f0ded-31bb-4373-9a67-f333d1a3e19c",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "e06e90f4-985d-431b-8e96-f3c470e415ed",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "654f0ded-31bb-4373-9a67-f333d1a3e19c",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "e06e90f4-985d-431b-8e96-f3c470e415ed",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "e06e90f4-985d-431b-8e96-f3c470e415ed",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ojex0nyd",
+      "id": "1",
+      "bbox": [
+        72,
+        58,
+        1080,
+        52
+      ],
+      "geometry": "rect",
+      "text": "Dashboard result: recommendation plus reasons and alternatives",
+      "textPreview": "Dashboard result: recommendation plus reasons and alternatives",
+      "resolvedFontSize": 38,
+      "resolvedTextStyle": {
+        "fontSize": 38,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Dashboard result: recommendation plus reasons and alternatives"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Dashboard result: recommendation plus reasons and alternatives",
+          "resolvedTextStyle": {
+            "fontSize": 38,
+            "color": "#111111",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Dashboard result: recommendation plus reasons and alternatives",
+              "fontSize": 38,
+              "color": "#111111",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ni5grihs",
+      "id": "2",
+      "bbox": [
+        86,
+        145,
+        490,
+        405
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EFF8FF",
+      "lineColor": "#B2DDFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfydg7",
+      "id": "3",
+      "bbox": [
+        122,
+        178,
+        300,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Example input",
+      "textPreview": "Example input",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "+mn-lt",
+        "color": "#175CD3",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Example input"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Example input",
+          "resolvedTextStyle": {
+            "fontSize": 26,
+            "color": "#175CD3",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Example input",
+              "fontSize": 26,
+              "color": "#175CD3",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gnyp8z2",
+      "id": "4",
+      "bbox": [
+        122,
+        240,
+        380,
+        180
+      ],
+      "geometry": "rect",
+      "text": "SKU: SKU001\nPlant: PLT005\nRequired quantity: 10,000\nCurrent inventory: 4,000\nProcurement horizon: 17 days\nWeights: balanced",
+      "textPreview": "SKU: SKU001 | Plant: PLT005 | Required quantity: 10,000 | Current inventory: 4,000 | Procurement horizon: 17 days | Weights: balanced",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#1D2939",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SKU: SKU001"
+          },
+          {
+            "index": 2,
+            "text": "Plant: PLT005"
+          },
+          {
+            "index": 3,
+            "text": "Required quantity: 10,000"
+          },
+          {
+            "index": 4,
+            "text": "Current inventory: 4,000"
+          },
+          {
+            "index": 5,
+            "text": "Procurement horizon: 17 days"
+          },
+          {
+            "index": 6,
+            "text": "Weights: balanced"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SKU: SKU001",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SKU: SKU001",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "Plant: PLT005",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Plant: PLT005",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "Required quantity: 10,000",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Required quantity: 10,000",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "Current inventory: 4,000",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Current inventory: 4,000",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "Procurement horizon: 17 days",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Procurement horizon: 17 days",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "Weights: balanced",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#1D2939",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Weights: balanced",
+              "fontSize": 22,
+              "color": "#1D2939",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0fexwnih",
+      "id": "5",
+      "bbox": [
+        668,
+        152,
+        380,
+        34
+      ],
+      "geometry": "rect",
+      "text": "Recommended action",
+      "textPreview": "Recommended action",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Recommended action"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Recommended action",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#111111",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Recommended action",
+              "fontSize": 28,
+              "color": "#111111",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fe5gnihw",
+      "id": "6",
+      "bbox": [
+        668,
+        218,
+        455,
+        248
+      ],
+      "geometry": "rect",
+      "text": "Order 10,500 units with 5% safety stock\n\n6,300 units from SUP001\n4,200 units from SUP004\n\nExpected cost: INR 38.62 lakh\nStockout risk: 5.5%\nExpected wastage: 0.0%",
+      "textPreview": "Order 10,500 units with 5% safety stock |  | 6,300 units from SUP001 | 4,200 units from SUP004 |  | Expected cost: INR 38.62 lakh | Stock...",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "+mn-lt",
+        "color": "#344054",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 8,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Order 10,500 units with 5% safety stock"
+          },
+          {
+            "index": 2,
+            "text": ""
+          },
+          {
+            "index": 3,
+            "text": "6,300 units from SUP001"
+          },
+          {
+            "index": 4,
+            "text": "4,200 units from SUP004"
+          },
+          {
+            "index": 5,
+            "text": ""
+          },
+          {
+            "index": 6,
+            "text": "Expected cost: INR 38.62 lakh"
+          },
+          {
+            "index": 7,
+            "text": "Stockout risk: 5.5%"
+          },
+          {
+            "index": 8,
+            "text": "Expected wastage: 0.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Order 10,500 units with 5% safety stock",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Order 10,500 units with 5% safety stock",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "6,300 units from SUP001",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "6,300 units from SUP001",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "4,200 units from SUP004",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4,200 units from SUP004",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "Expected cost: INR 38.62 lakh",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Expected cost: INR 38.62 lakh",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 7,
+          "text": "Stockout risk: 5.5%",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Stockout risk: 5.5%",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 8,
+          "text": "Expected wastage: 0.0%",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "color": "#344054",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Expected wastage: 0.0%",
+              "fontSize": 23,
+              "color": "#344054",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/edcfud0b",
+      "id": "7",
+      "bbox": [
+        668,
+        500,
+        440,
+        52
+      ],
+      "geometry": "rect",
+      "text": "What the manager sees: the best action, metrics, diagnostics, and alternative strategies.",
+      "textPreview": "What the manager sees: the best action, metrics, diagnostics, and alternative strategies.",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#475467",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What the manager sees: the best action, metrics,"
+          },
+          {
+            "index": 2,
+            "text": "diagnostics, and alternative strategies."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What the manager sees: the best action, metrics, diagnostics, and alternative strategies.",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#475467",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "What the manager sees: the best action, metrics, diagnostics, and alternative strategies.",
+              "fontSize": 20,
+              "color": "#475467",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dc3yl8zq",
+      "id": "8",
+      "bbox": [
+        72,
+        674,
+        520,
+        24
+      ],
+      "geometry": "rect",
+      "text": "AI-Driven Procurement Decision Intelligence",
+      "textPreview": "AI-Driven Procurement Decision Intelligence",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#667085",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI-Driven Procurement Decision Intelligence"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI-Driven Procurement Decision Intelligence",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#667085",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI-Driven Procurement Decision Intelligence",
+              "fontSize": 14,
+              "color": "#667085",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sbuxs3i5",
+      "id": "9",
+      "bbox": [
+        1168,
+        674,
+        40,
+        24
+      ],
+      "geometry": "rect",
+      "text": "05",
+      "textPreview": "05",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#667085",
+        "bold": true,
+        "alignment": "right",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#667085",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "fontSize": 14,
+              "color": "#667085",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
